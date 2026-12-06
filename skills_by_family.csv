@@ -1,0 +1,94 @@
+﻿role_family,skill,postings,family_size,pct_of_family,small_sample
+Account Management,Relationship Management,18,21,85.7,False
+Account Management,Sales / Targets,15,21,71.4,False
+Account Management,Communication,14,21,66.7,False
+Account Management,Reporting / Dashboards,10,21,47.6,False
+Account Management,Arabic,9,21,42.9,False
+Account Management,English,9,21,42.9,False
+Account Management,Customer Service,7,21,33.3,False
+Account Management,Teamwork,6,21,28.6,False
+Account Management,Analytical thinking,5,21,23.8,False
+Account Management,Negotiation,5,21,23.8,False
+Account Management,Presentation,5,21,23.8,False
+Account Management,Time Management,4,21,19.0,False
+Account Management,CRM,3,21,14.3,False
+Account Management,Excel / MS Office,3,21,14.3,False
+Account Management,Lead Generation / Prospecting,3,21,14.3,False
+Account Management,MS Office,3,21,14.3,False
+Account Management,Social / Digital Marketing,2,21,9.5,False
+Account Management,Excel,1,21,4.8,False
+Account Management,Problem Solving,1,21,4.8,False
+Account Management,Project Management,1,21,4.8,False
+Business Development & Sales,Sales / Targets,29,33,87.9,False
+Business Development & Sales,Communication,24,33,72.7,False
+Business Development & Sales,Relationship Management,22,33,66.7,False
+Business Development & Sales,Negotiation,20,33,60.6,False
+Business Development & Sales,Lead Generation / Prospecting,17,33,51.5,False
+Business Development & Sales,Arabic,15,33,45.5,False
+Business Development & Sales,English,15,33,45.5,False
+Business Development & Sales,Presentation,14,33,42.4,False
+Business Development & Sales,Customer Service,11,33,33.3,False
+Business Development & Sales,Reporting / Dashboards,10,33,30.3,False
+Business Development & Sales,Excel / MS Office,6,33,18.2,False
+Business Development & Sales,MS Office,6,33,18.2,False
+Business Development & Sales,Teamwork,6,33,18.2,False
+Business Development & Sales,CRM,5,33,15.2,False
+Business Development & Sales,Excel,4,33,12.1,False
+Business Development & Sales,Analytical thinking,3,33,9.1,False
+Business Development & Sales,ERP / SAP,2,33,6.1,False
+Business Development & Sales,Project Management,2,33,6.1,False
+Business Development & Sales,Time Management,2,33,6.1,False
+Business Development & Sales,Problem Solving,1,33,3.0,False
+Customer Support & Success,Customer Service,22,37,59.5,False
+Customer Support & Success,Communication,20,37,54.1,False
+Customer Support & Success,Sales / Targets,15,37,40.5,False
+Customer Support & Success,English,14,37,37.8,False
+Customer Support & Success,Arabic,12,37,32.4,False
+Customer Support & Success,Reporting / Dashboards,11,37,29.7,False
+Customer Support & Success,Problem Solving,10,37,27.0,False
+Customer Support & Success,Teamwork,8,37,21.6,False
+Customer Support & Success,Time Management,7,37,18.9,False
+Customer Support & Success,Analytical thinking,4,37,10.8,False
+Customer Support & Success,Excel / MS Office,4,37,10.8,False
+Customer Support & Success,MS Office,4,37,10.8,False
+Customer Support & Success,Relationship Management,4,37,10.8,False
+Customer Support & Success,ERP / SAP,3,37,8.1,False
+Customer Support & Success,Presentation,3,37,8.1,False
+Customer Support & Success,SQL,3,37,8.1,False
+Customer Support & Success,CRM,2,37,5.4,False
+Customer Support & Success,Negotiation,2,37,5.4,False
+Customer Support & Success,Project Management,2,37,5.4,False
+Customer Support & Success,Social / Digital Marketing,2,37,5.4,False
+Customer Support & Success,Python,1,37,2.7,False
+Data & Business Analysis,Analytical thinking,14,20,70.0,False
+Data & Business Analysis,Reporting / Dashboards,11,20,55.0,False
+Data & Business Analysis,Teamwork,10,20,50.0,False
+Data & Business Analysis,Communication,8,20,40.0,False
+Data & Business Analysis,SQL,6,20,30.0,False
+Data & Business Analysis,ERP / SAP,4,20,20.0,False
+Data & Business Analysis,Excel / MS Office,4,20,20.0,False
+Data & Business Analysis,Presentation,4,20,20.0,False
+Data & Business Analysis,Problem Solving,4,20,20.0,False
+Data & Business Analysis,CRM,3,20,15.0,False
+Data & Business Analysis,Project Management,3,20,15.0,False
+Data & Business Analysis,English,2,20,10.0,False
+Data & Business Analysis,Excel,2,20,10.0,False
+Data & Business Analysis,MS Office,2,20,10.0,False
+Data & Business Analysis,Python,2,20,10.0,False
+Data & Business Analysis,Sales / Targets,2,20,10.0,False
+Data & Business Analysis,Time Management,2,20,10.0,False
+Data & Business Analysis,Arabic,1,20,5.0,False
+Data & Business Analysis,Customer Service,1,20,5.0,False
+Data & Business Analysis,Negotiation,1,20,5.0,False
+Data & Business Analysis,Relationship Management,1,20,5.0,False
+Data Entry / Admin,Excel,5,10,50.0,True
+Data Entry / Admin,Excel / MS Office,5,10,50.0,True
+Data Entry / Admin,Arabic,3,10,30.0,True
+Data Entry / Admin,English,3,10,30.0,True
+Data Entry / Admin,Communication,2,10,20.0,True
+Data Entry / Admin,MS Office,2,10,20.0,True
+Data Entry / Admin,Reporting / Dashboards,2,10,20.0,True
+Data Entry / Admin,Customer Service,1,10,10.0,True
+Data Entry / Admin,ERP / SAP,1,10,10.0,True
+Data Entry / Admin,Teamwork,1,10,10.0,True
+Data Entry / Admin,Time Management,1,10,10.0,True

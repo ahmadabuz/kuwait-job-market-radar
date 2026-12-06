@@ -1,0 +1,5 @@
+.venv/
+.idea/
+cache/
+__pycache__/
+kuwait_jobs_raw.csv
